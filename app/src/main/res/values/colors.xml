@@ -3,4 +3,5 @@
     <color name="paper">#ECEAE4</color>
     <color name="ink">#151515</color>
     <color name="orange">#F08A1C</color>
+    <color name="icon_bg">#FFFFFF</color>
 </resources>

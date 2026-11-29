@@ -1,6 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-    <path android:fillColor="#F08A1C" android:pathData="M33,38h42a4,4 0,0 1,4 4v26a4,4 0,0 1,-4 4h-42a4,4 0,0 1,-4 -4v-26a4,4 0,0 1,4 -4z"/>
-    <path android:fillColor="#151515" android:pathData="M29,46h50v6h-50z"/>
-    <path android:fillColor="#151515" android:pathData="M36,60h12v3h-12z"/>
+    <!-- cartera: familia de iconos, #E94B2E sobre #FFFFFF -->
+    <path android:strokeColor="#E94B2E" android:strokeWidth="2.2" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M35,39H73A4,4 0 0 1 77,43V65A4,4 0 0 1 73,69H35A4,4 0 0 1 31,65V43A4,4 0 0 1 35,39Z"/>
+    <path android:strokeColor="#E94B2E" android:strokeWidth="2.2" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M31,48H77"/>
+    <path android:strokeColor="#E94B2E" android:strokeWidth="2.2" android:strokeLineCap="round" android:strokeLineJoin="round" android:pathData="M37,60H45"/>
 </vector>
